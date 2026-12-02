@@ -13,6 +13,7 @@ import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Achievement from "./components/Achievement";
 import Gallery from "./components/Gallery";
+import Evolution from "./components/Evolution";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -81,6 +82,7 @@ export default function App() {
             <Projects />
             <Achievement />
             <Gallery />
+            <Evolution />
             <Contact />
           </main>
           <Footer />
