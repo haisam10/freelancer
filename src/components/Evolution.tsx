@@ -146,7 +146,15 @@ export default function Evolution() {
           </AnimatePresence>
         </div>
         <p className="mt-10 max-w-3xl text-xs leading-relaxed text-ink/35"><Globe2 size={13} className="mr-1 inline"/> Educational interpretation, not a claim that every website in a given year looked the same. Each preview is an original illustrative recreation of common design patterns from that era.</p>
-        <div className="mt-8"><a href="https://www.webdesignmuseum.org/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-red">Explore the Web Design Museum <ArrowUpRight size={15}/></a></div>
+        <div className="mt-8 border-t border-ink/10 pt-6">
+          <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-ink/40">Further reading & references</p>
+          <div className="flex flex-wrap gap-x-6 gap-y-3">
+            <a href="https://www.webdesignmuseum.org/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-red">Web Design Museum <ArrowUpRight size={15}/></a>
+            <a href="https://alistapart.com/article/responsive-web-design/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-red">Responsive Web Design · A List Apart <ArrowUpRight size={15}/></a>
+            <a href="https://www.canva.com/learn/web-design-history/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-red">Web Design History · Canva <ArrowUpRight size={15}/></a>
+            <a href="https://www.netguru.com/blog/modern-web-design-trends" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-ink transition-colors hover:text-red">2026 Design Trends · Netguru <ArrowUpRight size={15}/></a>
+          </div>
+        </div>
       </div>
     </section>
   );
