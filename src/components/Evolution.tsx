@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Monitor, Smartphone, Globe2 } from "lucide-react";
 import Reveal, { SectionTag } from "./Reveal";
@@ -53,7 +53,7 @@ const eras = [
 
 function MiniBrowser({ era }: { era: (typeof eras)[number] }) {
   return (
-    <div className={`evo-browser evo-${era.style}`} style={{ ["--evo-paper" as string]: era.palette[0], ["--evo-primary" as string]: era.palette[1], ["--evo-accent" as string]: era.palette[2] }}>
+    <div className={`evo-browser evo-${era.style}`} style={{ "--evo-paper": era.palette[0], "--evo-primary": era.palette[1], "--evo-accent": era.palette[2] } as CSSProperties}>
       <div className="evo-browserbar">
         <span /><span /><span />
         <div>www.haisam-portfolio.com</div>
