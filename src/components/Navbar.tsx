@@ -10,6 +10,7 @@ const links = [
   { id: "work", label: "Work" },
   { id: "projects", label: "Projects" },
   { id: "gallery", label: "Gallery" },
+  { id: "evolution", label: "Web Evolution" },
   { id: "contact", label: "Contact" },
 ];
 
